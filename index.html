@@ -1,26 +1,234 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Srishti Fibre Manufacturing</title><link rel="stylesheet" href="/styles.css"></head>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srishti Fibre Manufacturing</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-<header class="site-head"><a class="brand" href="/"><img src="/logo.jpg" alt="Srishti Fibre Manufacturing logo"></a><nav><a href="#products">Products</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="btn small" href="/admin">Admin Login</a></nav></header>
+
+<header>
+  <div class="container">
+    <img src="logo.jpg" alt="Srishti Fibre Logo" class="logo">
+    <h1>Srishti Fibre Manufacturing</h1>
+    <p>Quality Fibre Products | Custom Size & Colour</p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="admin.html">Admin Login</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<section class="hero"><div class="hero-copy"><span class="eyebrow">DIRECT MANUFACTURER</span><h1>Weaving Strength.<br><em>Threading Quality.</em></h1><p>Reliable fibre products crafted with care. Explore our range of FRP markers, cooler bodies, fibre pots and custom-made solutions.</p><div class="actions"><a class="btn" href="#products">Explore Products</a><a class="btn outline" href="#contact">Send Enquiry</a></div></div><div class="hero-mark"><img src="/logo.jpg" alt="Srishti Fibre Manufacturing"></div></section>
-<section class="section" id="about"><div class="section-title"><span class="eyebrow">ABOUT US</span><h2>Built on strength. Made with quality.</h2></div><p class="lead">Srishti Fibre Manufacturing is a direct manufacturer of fibre products. We work to provide dependable products with options for custom sizes and colours.</p><div class="feature-row"><div class="feature"><b>Direct Manufacturing</b><span>Products made by our own manufacturing team.</span></div><div class="feature"><b>Custom Options</b><span>Ask us about custom size and colour requirements.</span></div><div class="feature"><b>Enquiry Support</b><span>Contact us for product details and availability.</span></div></div></section>
-<section class="section tinted" id="products"><div class="section-title"><span class="eyebrow">OUR RANGE</span><h2>Products</h2><p>Browse our product categories and contact us for specifications.</p></div><div class="product-grid" id="productGrid"><article class="product-card"><div class="product-symbol">FRP</div><h3>Fibre / Cable Markers</h3><p>FRP root markers and cable identification markers.</p></article><article class="product-card"><div class="product-symbol">FC</div><h3>Fibre Cooler Body</h3><p>Fibre cooler body products for your requirements.</p></article><article class="product-card"><div class="product-symbol">FP</div><h3>Fibre Pots</h3><p>Fibre pots in available and custom options.</p></article><article class="product-card"><div class="product-symbol">+</div><h3>Other Fibre Products</h3><p>Contact us to discuss your custom fibre product.</p></article></div></section>
-<section class="section" id="gallery"><div class="section-title"><span class="eyebrow">FROM OUR WORK</span><h2>Photo Gallery</h2><p>Product and manufacturing photographs will be added here.</p></div><div class="gallery-grid" id="galleryGrid"><div class="gallery-placeholder">Product photos coming soon</div><div class="gallery-placeholder">Factory photos coming soon</div><div class="gallery-placeholder">More product photos coming soon</div></div></section>
-<section class="section tinted"><div class="section-title"><span class="eyebrow">BEHIND THE PROCESS</span><h2>Manufacturing Videos</h2><p>Manufacturing videos will be available here soon.</p></div><div class="coming">VIDEOS COMING SOON</div></section>
-<section class="section" id="contact"><div class="contact-layout"><div><span class="eyebrow">LET'S CONNECT</span><h2>Tell us what you need.</h2><p>Share your product, size and colour requirements. Our team can follow up with you.</p><div class="contact-lines"><p><b>Phone:</b> <a id="phone1" href="tel:9319277061">9319277061</a> · <a id="phone2" href="tel:8433491339">8433491339</a></p><p><b>Email:</b> <a id="email" href="mailto:srishtifibre@gmail.com">srishtifibre@gmail.com</a></p><p><b>Address:</b> <span id="address">Joli Road, 3 KM, Bheda, Muzaffarnagar, Uttar Pradesh – 251314, India</span></p></div></div>
-<form id="enquiryForm" class="form-card"><h3>Product Enquiry</h3><label>Your Name<input name="name" required maxlength="100"></label><label>Mobile Number<input name="phone" required maxlength="25" inputmode="tel"></label><label>Product<select name="product"><option>Fibre / Cable Marker</option><option>Fibre Cooler Body</option><option>Fibre Pots</option><option>Other Fibre Product</option></select></label><label>Requirements<textarea name="message" rows="3" placeholder="Tell us the size, colour and quantity you need"></textarea></label><button class="btn" type="submit">Submit Enquiry</button><p id="formMsg" class="form-msg"></p></form></div></section>
-</main><footer><img src="/logo.jpg" alt=""><span>© <span id="year"></span> Srishti Fibre Manufacturing</span><a href="/admin">Admin</a></footer>
+<section id="home" class="hero">
+  <h2>Welcome to Srishti Fibre Manufacturing</h2>
+  <p>Manufacturer of quality fibre products with custom sizes and colours.</p>
+  <a href="#products" class="btn">Explore Products</a>
+</section>
+
+<section id="about" class="container">
+  <h2>About Our Company</h2>
+  <p>
+    Srishti Fibre Manufacturing manufactures quality fibre products.
+    We provide custom size and custom colour options according to customer
+    requirements.
+  </p>
+</section>
+
+<section id="products" class="container">
+  <h2>Our Products</h2>
+  <div id="productGrid" class="product-grid">
+    <p>Loading products...</p>
+  </div>
+</section>
+
+<section id="gallery" class="container">
+  <h2>Photo Gallery</h2>
+  <div id="galleryGrid" class="product-grid">
+    <p>Loading photos...</p>
+  </div>
+</section>
+
+<section id="videos" class="container">
+  <h2>Manufacturing Videos</h2>
+  <div id="videoGrid" class="product-grid">
+    <p>Loading videos...</p>
+  </div>
+</section>
+
+<section id="reviews" class="container">
+  <h2>Customer Reviews</h2>
+  <div id="reviewGrid" class="product-grid">
+    <p>Loading reviews...</p>
+  </div>
+</section>
+
+<section id="contact" class="container">
+  <h2>Contact Us</h2>
+  <div id="contactDetails">
+    <p>Phone: 9319277061, 8433491339</p>
+    <p>Email: srishtifibre@gmail.com</p>
+    <p>Address: Joli Road, 3 KM, Bheda, Muzaffarnagar, Uttar Pradesh - 251314</p>
+  </div>
+
+  <h3>Send Enquiry</h3>
+  <form id="enquiryForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="tel" name="phone" placeholder="Mobile Number" required>
+    <input type="email" name="email" placeholder="Email (Optional)">
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Enquiry</button>
+    <p id="formMessage"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Srishti Fibre Manufacturing. All Rights Reserved.</p>
+</footer>
+
 <script>
-document.getElementById("year").textContent=new Date().getFullYear();
-fetch("/api/site").then(r=>r.json()).then(data=>{
- const s=data.settings||{}; if(s.phone1){phone1.textContent=s.phone1;phone1.href="tel:"+s.phone1}
- if(s.phone2){phone2.textContent=s.phone2;phone2.href="tel:"+s.phone2}
- if(s.email){email.textContent=s.email;email.href="mailto:"+s.email}
- if(s.address)address.textContent=s.address;
- if(data.products?.length)productGrid.innerHTML=data.products.map(p=>`<article class="product-card">${p.image?`<img class="product-photo" src="${p.image}" alt="">`:`<div class="product-symbol">FRP</div>`}<span class="eyebrow">${esc(p.category)}</span><h3>${esc(p.name)}</h3><p>${esc(p.description||"Contact us for details.")}</p></article>`).join("");
- if(data.gallery?.length)galleryGrid.innerHTML=data.gallery.map(g=>`<figure><img src="${g.image}" alt="${esc(g.title)}"><figcaption>${esc(g.title)}</figcaption></figure>`).join("");
-}).catch(()=>{});
-function esc(v){return String(v||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-document.getElementById("enquiryForm").addEventListener("submit",async e=>{e.preventDefault();const f=new FormData(e.target);const body=Object.fromEntries(f.entries());const msg=document.getElementById("formMsg");try{const r=await fetch("/api/enquiries",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw Error(d.error);msg.textContent="Thank you! Your enquiry has been received.";e.target.reset()}catch(err){msg.textContent="Could not submit right now. Please call us directly."}});
-</script></body></html>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[char]));
+}
+
+function videoEmbed(url) {
+  try {
+    const u = new URL(url);
+    let id = "";
+
+    if (u.hostname.includes("youtube.com")) {
+      id = u.searchParams.get("v") || "";
+    } else if (u.hostname === "youtu.be") {
+      id = u.pathname.slice(1);
+    }
+
+    if (id) {
+      return `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(id)}"
+        title="Manufacturing video" allowfullscreen loading="lazy"></iframe>`;
+    }
+
+    if (u.hostname === "vimeo.com" || u.hostname.endsWith(".vimeo.com")) {
+      const match = u.pathname.match(/\/(\d+)/);
+      if (match) {
+        return `<iframe src="https://player.vimeo.com/video/${match[1]}"
+          title="Manufacturing video" allowfullscreen loading="lazy"></iframe>`;
+      }
+    }
+
+    return `<a href="${escapeHTML(url)}" target="_blank" rel="noopener">Watch Video</a>`;
+  } catch {
+    return "";
+  }
+}
+
+async function loadWebsite() {
+  try {
+    const response = await fetch("/api/site");
+    if (!response.ok) throw new Error("Unable to load website data");
+
+    const data = await response.json();
+    const settings = data.settings || {};
+
+    const contact = document.getElementById("contactDetails");
+    contact.innerHTML = `
+      <p>Phone: ${escapeHTML(settings.phone || "9319277061, 8433491339")}</p>
+      <p>Email: ${escapeHTML(settings.email || "srishtifibre@gmail.com")}</p>
+      <p>Address: ${escapeHTML(settings.address || "Joli Road, 3 KM, Bheda, Muzaffarnagar, Uttar Pradesh - 251314")}</p>
+    `;
+
+    const products = data.products || [];
+    document.getElementById("productGrid").innerHTML = products.length
+      ? products.map(item => `
+          <div class="product-card">
+            ${item.image ? `<img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.name)}">` : ""}
+            <h3>${escapeHTML(item.name)}</h3>
+            <p>${escapeHTML(item.description || "")}</p>
+          </div>
+        `).join("")
+      : "<p>Products will be added soon.</p>";
+
+    const gallery = data.gallery || [];
+    document.getElementById("galleryGrid").innerHTML = gallery.length
+      ? gallery.map(item => `
+          <div class="product-card">
+            <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.title || "Gallery photo")}">
+            <p>${escapeHTML(item.title || "")}</p>
+          </div>
+        `).join("")
+      : "<p>Photos will be added soon.</p>";
+
+    const videos = data.videos || [];
+    document.getElementById("videoGrid").innerHTML = videos.length
+      ? videos.map(item => `
+          <div class="product-card video-card">
+            <div class="video-frame">${videoEmbed(item.url || "")}</div>
+            <h3>${escapeHTML(item.title || "Manufacturing Video")}</h3>
+          </div>
+        `).join("")
+      : "<p>Manufacturing videos will be added soon.</p>";
+
+    const reviews = data.reviews || [];
+    document.getElementById("reviewGrid").innerHTML = reviews.length
+      ? reviews.map(item => `
+          <div class="product-card review-card">
+            <h3>${escapeHTML(item.name || "Customer")}</h3>
+            <p class="review-stars">${"★".repeat(Math.max(0, Math.min(5, Number(item.rating) || 0)))}</p>
+            <p>${escapeHTML(item.comment || item.review || "")}</p>
+          </div>
+        `).join("")
+      : "<p>Customer reviews will appear here soon.</p>";
+
+  } catch (error) {
+    console.error(error);
+    document.getElementById("productGrid").innerHTML =
+      "<p>Website data could not be loaded. Please try again later.</p>";
+  }
+}
+
+document.getElementById("enquiryForm").addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  const message = document.getElementById("formMessage");
+  const formData = Object.fromEntries(new FormData(this).entries());
+
+  message.textContent = "Sending...";
+
+  try {
+    const response = await fetch("/api/enquiries", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(formData)
+    });
+
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || "Unable to send enquiry");
+
+    message.textContent = "Your enquiry has been submitted successfully!";
+    this.reset();
+  } catch (error) {
+    message.textContent = error.message || "Something went wrong. Please try again.";
+  }
+});
+
+loadWebsite();
+</script>
+
+</body>
+</html>
