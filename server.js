@@ -197,3 +197,4 @@ app.post("/api/admin/change-password", auth, (req,res)=>{
 app.get("/admin", (_,res)=>res.sendFile(path.join(__dirname,"public","admin.html")));
 app.get("/", (_,res)=>res.sendFile(path.join(__dirname,"public","index.html")));
 app.listen(PORT,()=>console.log(`Srishti Fibre website running at http://localhost:${PORT}`));
+ 
